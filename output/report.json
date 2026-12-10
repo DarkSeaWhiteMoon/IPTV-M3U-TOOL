@@ -1,49 +1,50 @@
 {
-  "generated_at": "2026-12-09T03:45:24.772550+00:00",
+  "generated_at": "2026-12-10T07:38:33.028072+00:00",
   "collected_count": 402,
   "deduped_count": 239,
-  "playable_count": 75,
-  "failed_count": 164,
-  "selected_count": 75,
+  "playable_count": 73,
+  "failed_count": 166,
+  "selected_count": 73,
   "failure_counts": {
-    "segment_download_failed": 32,
     "ClientConnectorDNSError": 11,
     "http_500": 1,
-    "http_403": 24,
+    "segment_download_failed": 36,
+    "http_403": 27,
     "no_segment": 2,
     "http_567": 5,
-    "http_404": 5,
+    "http_404": 4,
     "http_401": 1,
-    "timeout": 79,
-    "ClientConnectorError": 1,
+    "timeout": 73,
     "http_400": 1,
+    "ClientOSError": 1,
     "ClientConnectorSSLError": 1,
-    "not_m3u8": 1
+    "http_504": 1,
+    "not_m3u8": 2
   },
   "fastest": {
-    "channel_name": "China en Vivo (1080p)",
-    "normalized_name": "ChinaenVivo",
+    "channel_name": "ViuTV (1080i)",
+    "normalized_name": "ViuTV",
     "group_title": "其他",
-    "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
+    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
     "playable": true,
     "status": 200,
-    "response_time_ms": 31.677951999995457,
-    "download_speed_kbps": 283089.8154448495,
-    "tested_url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index_1.m3u8",
-    "segment_url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index_1_2609728.ts?m=1788173810",
+    "response_time_ms": 101.29624700005024,
+    "download_speed_kbps": 168211.72227833368,
+    "tested_url": "https://10.fast.hidns.vip/163189/viu/video/index.php",
+    "segment_url": "https://10.fast.hidns.vip/163189/viu/video/249770094834930.jpg",
     "reason": "ok"
   },
   "slowest": {
-    "channel_name": "Jingmen Comprehensive News Channel",
-    "normalized_name": "JingmenComprehensiveNewsChannel",
+    "channel_name": "Baicheng TV [Geo-blocked]",
+    "normalized_name": "BaichengTV",
     "group_title": "其他",
-    "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+    "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
     "playable": true,
     "status": 200,
-    "response_time_ms": 4074.1221010000004,
-    "download_speed_kbps": 753.4793969051452,
-    "tested_url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
-    "segment_url": "https://stream.jmtv.com.cn/xwzh_sd/1796784924/1796787857938.ts",
+    "response_time_ms": 831.6903140000136,
+    "download_speed_kbps": 2211.726811262679,
+    "tested_url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+    "segment_url": "https://stream2.jlntv.cn/baicheng1_sd/1796887912/1796888250163.ts?_upt=87007dc81796895450",
     "reason": "ok"
   },
   "selected": {
@@ -55,10 +56,10 @@
         "url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 109.92140400000494,
-        "download_speed_kbps": 16790.996103348283,
+        "response_time_ms": 278.969466000035,
+        "download_speed_kbps": 6525.758382287211,
         "tested_url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
-        "segment_url": "https://s3.us-east-005.backblazeb2.com/abnvideos/7462dca5-92a6-482b-afd6-2d74e81031e3/segment_360p_0319.ts",
+        "segment_url": "https://s3.us-east-005.backblazeb2.com/abnvideos/4b8d55c0-3648-491f-8877-8b3da2030996/segment_360p_0002.ts",
         "reason": "ok"
       }
     ],
@@ -70,10 +71,10 @@
         "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1468.1430239999997,
-        "download_speed_kbps": 3516.9556748170003,
-        "tested_url": "http://v4-8f4aa12f6cd9a7dbf594514f1bff724a.livehwc4.com/play.kankanlive.com/live/1711956137852982.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=b335aa4d521c6a1d03d6abf12a57c627",
-        "segment_url": "http://v4-8f4aa12f6cd9a7dbf594514f1bff724a.livehwc4.com/play.kankanlive.com/live/1711956137852982_0.ts?vhost=play.kankanlive.com&edge_slice=true",
+        "response_time_ms": 1158.8475650000305,
+        "download_speed_kbps": 4661.985102466961,
+        "tested_url": "http://v4-3604b7607d86d2c16004620fc18c4fe2.livehwc4.com/play.kankanlive.com/live/1711956137852982.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=3ad7a396fa7aec15b207a2f9acd1fa67",
+        "segment_url": "http://v4-3604b7607d86d2c16004620fc18c4fe2.livehwc4.com/play.kankanlive.com/live/1711956137852982_8532.ts?vhost=play.kankanlive.com&edge_slice=true",
         "reason": "ok"
       }
     ],
@@ -85,10 +86,10 @@
         "url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 992.5084350000191,
-        "download_speed_kbps": 3891.8469959423082,
+        "response_time_ms": 921.3456079999673,
+        "download_speed_kbps": 2618.775040018897,
         "tested_url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/chunklist_b2000000.m3u8",
-        "segment_url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/media-uwaibrmfg_b2000000_51316.ts",
+        "segment_url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/media-uwaibrmfg_b2000000_61355.ts",
         "reason": "ok"
       }
     ],
@@ -100,10 +101,10 @@
         "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 272.4077469999884,
-        "download_speed_kbps": 62645.542013698,
+        "response_time_ms": 762.0289120000052,
+        "download_speed_kbps": 46231.48259415836,
         "tested_url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest/4.m3u8",
-        "segment_url": "https://videos-cloudfront-usp.jwpsrv.com/6b195e95_672ee62174aacee1cbfdab05afe9a215a08131c0/sites/BicLsxKk/media/Y4A49ZHA/versions/vGzca6fq/manifest.ism/manifest-video_0_RMHqibcs_C4zTJpLk=2669011-43.ts?channel_id=TvhvIHDL",
+        "segment_url": "https://videos-cloudfront-usp.jwpsrv.com/6b1ae764_6513e1268f28d2f05956c59a6aa178097e0c6833/sites/BicLsxKk/media/EmnlaKls/versions/MHsMO2D6/manifest.ism/manifest-video_0_45TAIVfK_izLmXF5D=2743350-4.ts?channel_id=TvhvIHDL",
         "reason": "ok"
       }
     ],
@@ -115,10 +116,10 @@
         "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1287.6937269999758,
-        "download_speed_kbps": 2358.5419419827585,
+        "response_time_ms": 831.6903140000136,
+        "download_speed_kbps": 2211.726811262679,
         "tested_url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
-        "segment_url": "https://stream2.jlntv.cn/baicheng1_sd/1796785311/1796787872375.ts?_upt=6df4cc5b1796795072",
+        "segment_url": "https://stream2.jlntv.cn/baicheng1_sd/1796887912/1796888250163.ts?_upt=87007dc81796895450",
         "reason": "ok"
       }
     ],
@@ -130,10 +131,10 @@
         "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1055.6154550000088,
-        "download_speed_kbps": 1962.0102311927797,
-        "tested_url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w631704006.m3u8",
-        "segment_url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/media_w631704006_6279.ts",
+        "response_time_ms": 609.8863010000173,
+        "download_speed_kbps": 3436.4873592982476,
+        "tested_url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w193397293.m3u8",
+        "segment_url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/media_w193397293_9074.ts",
         "reason": "ok"
       }
     ],
@@ -145,10 +146,10 @@
         "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5",
         "playable": true,
         "status": 200,
-        "response_time_ms": 425.70611700000427,
-        "download_speed_kbps": 29990.390411175915,
+        "response_time_ms": 386.9109279999634,
+        "download_speed_kbps": 32214.933696518307,
         "tested_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/chunklist_b2596000_slENG.m3u8?id=5",
-        "segment_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/media-uoljclou7_b2596000_slENG_305026.ts?id=5",
+        "segment_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/media-uoljclou7_b2596000_slENG_315065.ts?id=5",
         "reason": "ok"
       }
     ],
@@ -160,10 +161,10 @@
         "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 840.4293769999924,
-        "download_speed_kbps": 6116.180017825606,
+        "response_time_ms": 647.4496669999894,
+        "download_speed_kbps": 8438.081455035019,
         "tested_url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
-        "segment_url": "https://video.bread-tv.com:8091/hls-live24/online/8413.ts",
+        "segment_url": "https://video.bread-tv.com:8091/hls-live24/online/19566.ts",
         "reason": "ok"
       }
     ],
@@ -175,55 +176,10 @@
         "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 312.13263500001176,
-        "download_speed_kbps": 14130.957921659483,
-        "tested_url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/chunklist_w644782883_b1000000.m3u8",
-        "segment_url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/media_w644782883_b1000000_196561.ts",
-        "reason": "ok"
-      }
-    ],
-    "CCTV1": [
-      {
-        "channel_name": "CCTV-1 (720p)",
-        "normalized_name": "CCTV1",
-        "group_title": "CCTV",
-        "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
-        "playable": true,
-        "status": 200,
-        "response_time_ms": 118.50675799999522,
-        "download_speed_kbps": 22497.47102990082,
-        "tested_url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
-        "segment_url": "http://74.91.26.218:82/live/cctv1md/segment_55287.ts",
-        "reason": "ok"
-      }
-    ],
-    "CCTV12": [
-      {
-        "channel_name": "CCTV-12 (720p)",
-        "normalized_name": "CCTV12",
-        "group_title": "CCTV",
-        "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-        "playable": true,
-        "status": 200,
-        "response_time_ms": 133.08920599999396,
-        "download_speed_kbps": 24004.714931601782,
-        "tested_url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-        "segment_url": "http://74.91.26.218:82/live/cctv12md/segment_55279.ts",
-        "reason": "ok"
-      }
-    ],
-    "CCTV3": [
-      {
-        "channel_name": "CCTV-3 (720p)",
-        "normalized_name": "CCTV3",
-        "group_title": "CCTV",
-        "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-        "playable": true,
-        "status": 200,
-        "response_time_ms": 76.09809400000245,
-        "download_speed_kbps": 39895.95306753802,
-        "tested_url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-        "segment_url": "http://74.91.26.218:82/live/cctv3md/segment_43332.ts",
+        "response_time_ms": 315.62880499996027,
+        "download_speed_kbps": 13452.008285148107,
+        "tested_url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/chunklist_w983861002_b1000000.m3u8",
+        "segment_url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/media_w983861002_b1000000_206600.ts",
         "reason": "ok"
       }
     ],
@@ -235,10 +191,10 @@
         "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 444.1499609999937,
-        "download_speed_kbps": 17164.02902165684,
+        "response_time_ms": 588.2799650000266,
+        "download_speed_kbps": 9753.675010614903,
         "tested_url": "https://cdnbarinas.tvzamora.com/cctv/tracks-v1a1/mono.ts.m3u8",
-        "segment_url": "https://cdnbarinas.tvzamora.com/cctv/tracks-v1a1/2026/12/09/03/44/18-05606.ts",
+        "segment_url": "https://cdnbarinas.tvzamora.com/cctv/tracks-v1a1/2026/12/10/07/37/26-05606.ts",
         "reason": "ok"
       },
       {
@@ -248,10 +204,10 @@
         "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1022.230707999995,
-        "download_speed_kbps": 13439.491080990669,
-        "tested_url": "https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4",
-        "segment_url": "https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/fragment.ts?bitrate=5192000&audioId=1&videoId=4&startTime=818480650600",
+        "response_time_ms": 1289.5450380000284,
+        "download_speed_kbps": 8581.857520162697,
+        "tested_url": "https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4",
+        "segment_url": "https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/fragment.ts?bitrate=5192000&audioId=1&videoId=4&startTime=818581042600",
         "reason": "ok"
       }
     ],
@@ -263,10 +219,10 @@
         "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 315.0111789999812,
-        "download_speed_kbps": 5402.97929152252,
+        "response_time_ms": 277.3338860000081,
+        "download_speed_kbps": 13021.686334591292,
         "tested_url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN_1.m3u8",
-        "segment_url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN_1_11060578.ts?m=1730354323",
+        "segment_url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN_1_11077293.ts?m=1730354323",
         "reason": "ok"
       }
     ],
@@ -278,10 +234,10 @@
         "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 154.50764799999206,
-        "download_speed_kbps": 233226.24538727858,
+        "response_time_ms": 546.5201939999815,
+        "download_speed_kbps": 9867.84618153733,
         "tested_url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master1080p.m3u8",
-        "segment_url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master1080p_14509860.ts",
+        "segment_url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master1080p_14526591.ts",
         "reason": "ok"
       }
     ],
@@ -293,10 +249,10 @@
         "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 285.4733499999895,
-        "download_speed_kbps": 53482.449375616314,
+        "response_time_ms": 358.3546269999829,
+        "download_speed_kbps": 39713.6617603477,
         "tested_url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index_6.m3u8",
-        "segment_url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index_6_7833673.ts?m=1753844038",
+        "segment_url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index_6_7850413.ts?m=1753844038",
         "reason": "ok"
       }
     ],
@@ -308,10 +264,10 @@
         "url": "https://cdn.qd.je/163189/ch8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 63.64529100000027,
-        "download_speed_kbps": 67663.05691439209,
+        "response_time_ms": 126.35106199996926,
+        "download_speed_kbps": 37497.30798184858,
         "tested_url": "https://cdn6.cc.cd/163189/ch8",
-        "segment_url": "https://cdn6.cc.cd/api/ch8/5964458",
+        "segment_url": "https://cdn6.cc.cd/api/ch8/5977006",
         "reason": "ok"
       }
     ],
@@ -323,10 +279,10 @@
         "url": "https://cdn.qd.je/163189/chu",
         "playable": true,
         "status": 200,
-        "response_time_ms": 81.60080700000094,
-        "download_speed_kbps": 44296.83657542461,
+        "response_time_ms": 101.45474699999113,
+        "download_speed_kbps": 71701.65377690241,
         "tested_url": "https://cdn6.cc.cd/163189/chu",
-        "segment_url": "https://cdn6.cc.cd/api/chu/5807358",
+        "segment_url": "https://cdn6.cc.cd/api/chu/5819907",
         "reason": "ok"
       }
     ],
@@ -338,10 +294,10 @@
         "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1220.1056429999824,
-        "download_speed_kbps": 5401.744364931101,
+        "response_time_ms": 1107.1226560000014,
+        "download_speed_kbps": 8452.83839929143,
         "tested_url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
-        "segment_url": "http://play1-qk.nmtv.cn/live/1735546697341033-1796695465.ts?txspiseq=106574091166430585368",
+        "segment_url": "http://play1-qk.nmtv.cn/live/1735546697341033-1796722431.ts?txspiseq=106574091166430585368",
         "reason": "ok"
       }
     ],
@@ -353,10 +309,10 @@
         "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 36.08662700000309,
-        "download_speed_kbps": 151631.59539047,
+        "response_time_ms": 32.45607700000619,
+        "download_speed_kbps": 41130.681444183334,
         "tested_url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_1.m3u8",
-        "segment_url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_1_8169328.ts?m=1796787485",
+        "segment_url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_1_8186101.ts?m=1796794058",
         "reason": "ok"
       }
     ],
@@ -368,10 +324,10 @@
         "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 31.677951999995457,
-        "download_speed_kbps": 283089.8154448495,
+        "response_time_ms": 123.76381600000741,
+        "download_speed_kbps": 65152.77925956565,
         "tested_url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index_1.m3u8",
-        "segment_url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index_1_2609728.ts?m=1788173810",
+        "segment_url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index_1_2626510.ts?m=1788173810",
         "reason": "ok"
       }
     ],
@@ -383,10 +339,10 @@
         "url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 31.6125129999989,
-        "download_speed_kbps": 196742.86627050187,
+        "response_time_ms": 111.94368700000723,
+        "download_speed_kbps": 67382.16950471126,
         "tested_url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index_1.m3u8",
-        "segment_url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index_1_1787529.ts?m=1788172706",
+        "segment_url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index_1_1804291.ts?m=1788172706",
         "reason": "ok"
       }
     ],
@@ -398,10 +354,10 @@
         "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 2844.096061999977,
-        "download_speed_kbps": 4913.416219718117,
+        "response_time_ms": 890.8798300000171,
+        "download_speed_kbps": 7591.016446576307,
         "tested_url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
-        "segment_url": "http://hwapi.yntv.net/ew265l/848y54-1796787877000.ts",
+        "segment_url": "http://hwapi.yntv.net/ew265l/848y54-1796888265000.ts",
         "reason": "ok"
       }
     ],
@@ -413,10 +369,10 @@
         "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 30.083990999997923,
-        "download_speed_kbps": 259345.64547458958,
+        "response_time_ms": 132.90591200001245,
+        "download_speed_kbps": 66229.45509982784,
         "tested_url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index_1.m3u8",
-        "segment_url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index_1_1800441.ts?m=1796787161",
+        "segment_url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index_1_1817208.ts?m=1796793786",
         "reason": "ok"
       }
     ],
@@ -428,10 +384,10 @@
         "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1089.3161900000052,
-        "download_speed_kbps": 35137.53326424718,
+        "response_time_ms": 1813.30108100002,
+        "download_speed_kbps": 19214.89715147166,
         "tested_url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
-        "segment_url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD-ss-3279547368-1796768537-20261209T034503.ts?volcDst=MTAuMTMuOC4xNDM",
+        "segment_url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD-ss-3284184626-1796861922-20261210T073812.ts?volcDst=MTAuMTMuOC4xNDM",
         "reason": "ok"
       }
     ],
@@ -443,10 +399,10 @@
         "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 160.2219929999933,
-        "download_speed_kbps": 60256.24811928065,
+        "response_time_ms": 192.7689350000037,
+        "download_speed_kbps": 28645.458093554524,
         "tested_url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index_5.m3u8",
-        "segment_url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index_5_7835398.ts?m=1753843976",
+        "segment_url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index_5_7852142.ts?m=1753843976",
         "reason": "ok"
       }
     ],
@@ -458,10 +414,10 @@
         "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 254.50648099999285,
-        "download_speed_kbps": 4064.2183988910297,
+        "response_time_ms": 152.51352799998585,
+        "download_speed_kbps": 5901.556221853818,
         "tested_url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
-        "segment_url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/2026-12-09/11/44-58_45160.ts",
+        "segment_url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/2026-12-10/15/38-09_27468.ts",
         "reason": "ok"
       }
     ],
@@ -473,10 +429,10 @@
         "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1108.6446849999732,
-        "download_speed_kbps": 7230.281891476855,
+        "response_time_ms": 151.8632190000062,
+        "download_speed_kbps": 11679.318717870221,
         "tested_url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
-        "segment_url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/2026-12-09/11/45-01_45150.ts",
+        "segment_url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/2026-12-10/15/38-11_27463.ts",
         "reason": "ok"
       }
     ],
@@ -488,10 +444,10 @@
         "url": "https://live.streamingfast.net/osmflivech2.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 738.0358979999926,
-        "download_speed_kbps": 5306.075003309125,
+        "response_time_ms": 469.1408990000241,
+        "download_speed_kbps": 9126.930830722005,
         "tested_url": "https://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-3.m3u8",
-        "segment_url": "https://live.streamingfast.net/hls-live/streams/goodtv/events/_definst_/liveevent/live-ch2-3Num88078.ts",
+        "segment_url": "https://live.streamingfast.net/hls-live/streams/goodtv/events/_definst_/liveevent/live-ch2-3Num100626.ts",
         "reason": "ok"
       }
     ],
@@ -503,10 +459,10 @@
         "url": "https://live.streamingfast.net/osmflivech1.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 708.2838809999998,
-        "download_speed_kbps": 5210.867561211184,
+        "response_time_ms": 391.35773300000665,
+        "download_speed_kbps": 9358.695246248768,
         "tested_url": "https://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-3.m3u8",
-        "segment_url": "https://live.streamingfast.net/hls-live/streams/goodtv/events/_definst_/liveevent/live-ch1-3Num3488.ts",
+        "segment_url": "https://live.streamingfast.net/hls-live/streams/goodtv/events/_definst_/liveevent/live-ch1-3Num5237.ts",
         "reason": "ok"
       }
     ],
@@ -518,10 +474,10 @@
         "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 205.94831200000385,
-        "download_speed_kbps": 21750.795244496505,
+        "response_time_ms": 128.9072040000292,
+        "download_speed_kbps": 53409.79335467417,
         "tested_url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
-        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite-133946.ts",
+        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite-159024.ts",
         "reason": "ok"
       }
     ],
@@ -533,10 +489,10 @@
         "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 227.654503000025,
-        "download_speed_kbps": 19874.464614000823,
+        "response_time_ms": 143.5959180000168,
+        "download_speed_kbps": 53375.449471175234,
         "tested_url": "https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8",
-        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/gdtv-134038.ts",
+        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/gdtv-159135.ts",
         "reason": "ok"
       }
     ],
@@ -548,10 +504,10 @@
         "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
         "playable": true,
         "status": 200,
-        "response_time_ms": 524.3060230000083,
-        "download_speed_kbps": 4687.242811175234,
+        "response_time_ms": 432.2831560000395,
+        "download_speed_kbps": 6085.001245567775,
         "tested_url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
-        "segment_url": "http://111.59.24.227:8181/tsfile/live/live_1001_1_40537444.ts?key=txiptv&key2=40537444",
+        "segment_url": "http://111.59.24.227:8181/tsfile/live/live_1001_1_40557520.ts?key=txiptv&key2=40557520",
         "reason": "ok"
       }
     ],
@@ -563,10 +519,10 @@
         "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1231.6104639999992,
-        "download_speed_kbps": 4847.097332292822,
+        "response_time_ms": 1462.0655239999678,
+        "download_speed_kbps": 5732.748737014297,
         "tested_url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
-        "segment_url": "https://tencentplaybusiness.gztv.com/live/zonghes-1796127617.ts?txspiseq=105152762381342924868",
+        "segment_url": "https://tencentplaybusiness.gztv.com/live/zonghes-1796152714.ts?txspiseq=105152762381342924868",
         "reason": "ok"
       }
     ],
@@ -578,10 +534,10 @@
         "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 183.92024799999263,
-        "download_speed_kbps": 13782.074814578777,
+        "response_time_ms": 75.1378260000024,
+        "download_speed_kbps": 34105.313933342935,
         "tested_url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
-        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv-133997.ts",
+        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv-159076.ts",
         "reason": "ok"
       }
     ],
@@ -593,10 +549,10 @@
         "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1176.8120520000025,
-        "download_speed_kbps": 1493.6582580149286,
+        "response_time_ms": 1476.1105380000004,
+        "download_speed_kbps": 2928.0208908178315,
         "tested_url": "https://stream.hrbtv.net/xwzh/sd/live.m3u8",
-        "segment_url": "https://stream.hrbtv.net/xwzh_sd/1796787077/1796787890706.ts",
+        "segment_url": "https://stream.hrbtv.net/xwzh_sd/1796887404/1796888273067.ts",
         "reason": "ok"
       }
     ],
@@ -608,10 +564,10 @@
         "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1385.4147469999987,
-        "download_speed_kbps": 2283.336241100466,
+        "response_time_ms": 797.943905000011,
+        "download_speed_kbps": 3211.9147691114676,
         "tested_url": "https://stream.hrbtv.net/yspd/sd/live.m3u8",
-        "segment_url": "https://stream.hrbtv.net/yspd_sd/1796787102/1796787856555.ts",
+        "segment_url": "https://stream.hrbtv.net/yspd_sd/1796887420/1796888246817.ts",
         "reason": "ok"
       }
     ],
@@ -623,10 +579,10 @@
         "url": "https://event.pull.hebtv.com/live/live101.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1661.362543999985,
-        "download_speed_kbps": 5863.214470707697,
+        "response_time_ms": 1089.290224000024,
+        "download_speed_kbps": 7231.195745658765,
         "tested_url": "https://event.pull.hebtv.com/live/live101.m3u8",
-        "segment_url": "https://event.pull.hebtv.com/live/live101-598911360.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000",
+        "segment_url": "https://event.pull.hebtv.com/live/live101-598937984.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000",
         "reason": "ok"
       }
     ],
@@ -638,10 +594,10 @@
         "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1095.2497579999942,
-        "download_speed_kbps": 9027.194858984341,
+        "response_time_ms": 817.7717009999697,
+        "download_speed_kbps": 10833.642859217374,
         "tested_url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
-        "segment_url": "https://pull-gy1.vzan.com/slowlive/415983998730568937/671124258148-3-3498116_9984_78126_d0_mb330015_sb330015_ms3498116.ts?vzlive=1",
+        "segment_url": "https://pull-gy1.vzan.com/slowlive/415983998730568937/120724838994-3-1956140_5611_5215_d0_mb293209_sb293209_ms1956140.ts?vzlive=1",
         "reason": "ok"
       }
     ],
@@ -653,10 +609,10 @@
         "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1098.9074610000102,
-        "download_speed_kbps": 53523.29562984399,
+        "response_time_ms": 1270.570988999964,
+        "download_speed_kbps": 2880.6859492563203,
         "tested_url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-        "segment_url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST-6986773-1-hls.ts",
+        "segment_url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST-7003504-1-hls.ts",
         "reason": "ok"
       }
     ],
@@ -668,10 +624,10 @@
         "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
         "playable": true,
         "status": 200,
-        "response_time_ms": 4074.1221010000004,
-        "download_speed_kbps": 753.4793969051452,
+        "response_time_ms": 1141.410785000005,
+        "download_speed_kbps": 6953.596694771199,
         "tested_url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
-        "segment_url": "https://stream.jmtv.com.cn/xwzh_sd/1796784924/1796787857938.ts",
+        "segment_url": "https://stream.jmtv.com.cn/xwzh_sd/1796887337/1796888248565.ts",
         "reason": "ok"
       }
     ],
@@ -683,25 +639,10 @@
         "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9901",
         "playable": true,
         "status": 200,
-        "response_time_ms": 3436.0106719999803,
-        "download_speed_kbps": 5670.663382039805,
-        "tested_url": "https://ec04-pop1-hlc.tv360.vn/bpk-token/xkhaemmfleydcn7ohnelxdqcgg5i4arr/bpk-tv/166/output/166-audio_214835_und=214800-video=5254000.m3u8",
-        "segment_url": "https://ec04-pop1-hlc.tv360.vn/bpk-token/xkhaemmfleydcn7ohnelxdqcgg5i4arr/bpk-tv/166/output/166-audio_214835_und=214800-video=5254000-898393934.ts",
-        "reason": "ok"
-      }
-    ],
-    "KangbaTV": [
-      {
-        "channel_name": "Kangba TV",
-        "normalized_name": "KangbaTV",
-        "group_title": "其他",
-        "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
-        "playable": true,
-        "status": 200,
-        "response_time_ms": 529.9809690000075,
-        "download_speed_kbps": 4514.302815215666,
-        "tested_url": "http://110.185.237.164:8888/hls/30/index.m3u8",
-        "segment_url": "http://110.185.237.164:8888/hls/30/chunk_342336.ts",
+        "response_time_ms": 2392.930913999976,
+        "download_speed_kbps": 7453.175554835955,
+        "tested_url": "https://ec04-pop1-hlc.tv360.vn/bpk-token/m5i2gwcq4cefqdkoplewmundlbtvdi2y/bpk-tv/166/output/166-audio_214835_und=214800-video=5254000.m3u8",
+        "segment_url": "https://ec04-pop1-hlc.tv360.vn/bpk-token/m5i2gwcq4cefqdkoplewmundlbtvdi2y/bpk-tv/166/output/166-audio_214835_und=214800-video=5254000-898444128.ts",
         "reason": "ok"
       }
     ],
@@ -713,10 +654,10 @@
         "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 2055.473608999989,
-        "download_speed_kbps": 3776.0010232910595,
+        "response_time_ms": 1051.678814000013,
+        "download_speed_kbps": 4762.788392638736,
         "tested_url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-        "segment_url": "https://liveplus.lzr.com.cn/xwzh_HD/1796784422/1796787862416.ts",
+        "segment_url": "https://liveplus.lzr.com.cn/xwzh_HD/1796886832/1796888252634.ts",
         "reason": "ok"
       }
     ],
@@ -728,10 +669,10 @@
         "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1508.4505539999782,
-        "download_speed_kbps": 6251.5430451735765,
+        "response_time_ms": 708.5883849999846,
+        "download_speed_kbps": 6952.364448612404,
         "tested_url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-        "segment_url": "https://liveplus.lzr.com.cn/wlpd_HD/1796785096/1796787861245.ts",
+        "segment_url": "https://liveplus.lzr.com.cn/wlpd_HD/1796887495/1796888245621.ts",
         "reason": "ok"
       }
     ],
@@ -743,10 +684,10 @@
         "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1331.4714789999869,
-        "download_speed_kbps": 2296.118876766958,
+        "response_time_ms": 973.2936960000416,
+        "download_speed_kbps": 4987.644959861804,
         "tested_url": "https://mumbai-edge.smartplaytv.in/LoveNature/tracks-v1a1/mono.m3u8",
-        "segment_url": "https://mumbai-edge.smartplaytv.in/LoveNature/tracks-v1a1/2026/12/09/03/45/00-06006.ts",
+        "segment_url": "https://mumbai-edge.smartplaytv.in/LoveNature/tracks-v1a1/2026/12/10/07/38/05-05973.ts",
         "reason": "ok"
       }
     ],
@@ -758,10 +699,10 @@
         "url": "https://ntd02.akamaized.net/HD-NY/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 180.4096770000001,
-        "download_speed_kbps": 17346.253154196816,
+        "response_time_ms": 660.1781749999986,
+        "download_speed_kbps": 12771.502568857231,
         "tested_url": "https://ntd02.akamaized.net/HD-NY/tracks-v4a1/mono.m3u8",
-        "segment_url": "https://ntd02.akamaized.net/HD-NY/tracks-v4a1/2026/12/09/03/15/50-01401.ts",
+        "segment_url": "https://ntd02.akamaized.net/HD-NY/tracks-v4a1/2026/12/10/07/09/04-01401.ts",
         "reason": "ok"
       }
     ],
@@ -773,10 +714,10 @@
         "url": "https://live.ntdtv.com/aplive200/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 747.3433269999816,
-        "download_speed_kbps": 7913.175114753941,
+        "response_time_ms": 244.57792500004416,
+        "download_speed_kbps": 119903.60278608739,
         "tested_url": "https://live.ntdtv.com/aplive200/playlist.m3u8",
-        "segment_url": "https://live.ntdtv.com/aplive200/media_2793.ts",
+        "segment_url": "https://live.ntdtv.com/aplive200/media_4191.ts",
         "reason": "ok"
       }
     ],
@@ -788,10 +729,10 @@
         "url": "https://live.ntdtv.com/mllive860/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 159.0927150000141,
-        "download_speed_kbps": 10676.329569898817,
+        "response_time_ms": 29.314889000033872,
+        "download_speed_kbps": 24230.347110427283,
         "tested_url": "https://live.ntdtv.com/mllive860/playlist.m3u8",
-        "segment_url": "https://live.ntdtv.com/mllive860/media_4723.ts",
+        "segment_url": "https://live.ntdtv.com/mllive860/media_14763.ts",
         "reason": "ok"
       }
     ],
@@ -803,10 +744,10 @@
         "url": "https://live.ntdtv.com/cwlive220/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 102.70314999999641,
-        "download_speed_kbps": 5683.931279851851,
+        "response_time_ms": 140.9232359999919,
+        "download_speed_kbps": 11270.361670700668,
         "tested_url": "https://live.ntdtv.com/cwlive220/playlist.m3u8",
-        "segment_url": "https://live.ntdtv.com/cwlive220/media_4723.ts",
+        "segment_url": "https://live.ntdtv.com/cwlive220/media_14761.ts",
         "reason": "ok"
       }
     ],
@@ -818,10 +759,10 @@
         "url": "https://live.ntdtv.com/cnlive900/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 102.41227200000935,
-        "download_speed_kbps": 9610.709964010488,
+        "response_time_ms": 57.85297900001751,
+        "download_speed_kbps": 31025.53270283678,
         "tested_url": "https://live.ntdtv.com/cnlive900/playlist.m3u8",
-        "segment_url": "https://live.ntdtv.com/cnlive900/media_127261.ts",
+        "segment_url": "https://live.ntdtv.com/cnlive900/media_137298.ts",
         "reason": "ok"
       }
     ],
@@ -833,10 +774,10 @@
         "url": "https://ntd02.akamaized.net/HD-LA/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 57.00713400000268,
-        "download_speed_kbps": 32145.57396209202,
+        "response_time_ms": 118.91871400001719,
+        "download_speed_kbps": 12786.707827965554,
         "tested_url": "https://ntd02.akamaized.net/HD-LA/tracks-v3a1/mono.m3u8",
-        "segment_url": "https://ntd02.akamaized.net/HD-LA/tracks-v3a1/2026/12/09/03/06/12-07007.ts",
+        "segment_url": "https://ntd02.akamaized.net/HD-LA/tracks-v3a1/2026/12/10/06/59/21-07007.ts",
         "reason": "ok"
       }
     ],
@@ -848,10 +789,10 @@
         "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1326.9623420000016,
-        "download_speed_kbps": 4875.937209867215,
+        "response_time_ms": 1031.135708000022,
+        "download_speed_kbps": 6247.030864708626,
         "tested_url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL-avc1_3000000=674-mp4a_256000=194.m3u8",
-        "segment_url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/_shared_058c9d47af5e92e47efeac4a31338f08/NeigMGL-avc1_3000000=674-mp4a_256000=194-begin=3767174490000000-dur=40000000-seq=94179363.ts",
+        "segment_url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/_shared_058c9d47af5e92e47efeac4a31338f08/NeigMGL-avc1_3000000=674-mp4a_256000=194-begin=3768178370000000-dur=40000000-seq=94204460.ts",
         "reason": "ok"
       }
     ],
@@ -863,10 +804,10 @@
         "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
         "playable": true,
         "status": 200,
-        "response_time_ms": 260.00896799999396,
-        "download_speed_kbps": 30513.472213020297,
+        "response_time_ms": 272.76383599996734,
+        "download_speed_kbps": 35051.5797968227,
         "tested_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/chunklist_b2596000_slENG.m3u8?id=3",
-        "segment_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/media-u0g112kh9_b2596000_slENG_305029.ts?id=3",
+        "segment_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/media-u0g112kh9_b2596000_slENG_315068.ts?id=3",
         "reason": "ok"
       }
     ],
@@ -878,10 +819,10 @@
         "url": "https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 507.94403000000443,
-        "download_speed_kbps": 4976.794750107945,
-        "tested_url": "https://dzkyvlfyge.erbvr.com/PeaceTvChinese/tracks-v1a1/mono.m3u8?sid=2LL773zJhU6m-vg8EcQA9w&bvr_flags=1&bvr_ch=PeaceTvChinese&bvr_bw=5860000",
-        "segment_url": "https://dzkyvlfyge.fdc.ercdn.net/boauvytocq/PeaceTvChinese/tracks-v1a1/2026/12/09/03/44/42-06000.ts?sid=2LL773zJhU6m-vg8EcQA9w&bvr_flags=1&bvr_ch=PeaceTvChinese&bvr_bw=5860000",
+        "response_time_ms": 934.0224720000379,
+        "download_speed_kbps": 4377.803345434326,
+        "tested_url": "https://dzkyvlfyge.erbvr.com/PeaceTvChinese/tracks-v1a1/mono.m3u8?sid=MAyb7KNx9EmBKpF5tqYDEg&bvr_flags=1&bvr_ch=PeaceTvChinese&bvr_bw=5460000",
+        "segment_url": "https://dzkyvlfyge.fdc.ercdn.net/boauvytocq/PeaceTvChinese/tracks-v1a1/2026/12/10/07/37/36-06000.ts?sid=MAyb7KNx9EmBKpF5tqYDEg&bvr_flags=1&bvr_ch=PeaceTvChinese&bvr_bw=5460000",
         "reason": "ok"
       }
     ],
@@ -893,10 +834,10 @@
         "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 3280.2678639999954,
-        "download_speed_kbps": 3070.7266001327207,
+        "response_time_ms": 1178.036517999999,
+        "download_speed_kbps": 3546.1319374379586,
         "tested_url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
-        "segment_url": "http://video10.qtv.com.cn/drm/qtv2at/1754657/1796769090.ts",
+        "segment_url": "http://video10.qtv.com.cn/drm/qtv2at/1754746/1796860153.ts",
         "reason": "ok"
       }
     ],
@@ -908,10 +849,10 @@
         "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 311.4078330000041,
-        "download_speed_kbps": 7177.434672328377,
+        "response_time_ms": 241.5662259999749,
+        "download_speed_kbps": 8018.511551356013,
         "tested_url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
-        "segment_url": "http://video10.qtv.com.cn/drm/qtv5at/1754657/1796769091.ts",
+        "segment_url": "http://video10.qtv.com.cn/drm/qtv5at/1754746/1796860155.ts",
         "reason": "ok"
       }
     ],
@@ -923,10 +864,10 @@
         "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 610.5204929999957,
-        "download_speed_kbps": 4177.772826434128,
+        "response_time_ms": 566.3452559999769,
+        "download_speed_kbps": 5163.220540161132,
         "tested_url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream05/streamPlaylist.m3u8",
-        "segment_url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream05/20261130T050802/ts/89839/sequence_179678784.ts",
+        "segment_url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream05/20261130T050802/ts/89844/sequence_179688823.ts",
         "reason": "ok"
       }
     ],
@@ -938,10 +879,10 @@
         "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1434.1880339999875,
-        "download_speed_kbps": 2553.4665097413513,
+        "response_time_ms": 765.7663900000102,
+        "download_speed_kbps": 2433.7671670731834,
         "tested_url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
-        "segment_url": "http://stream2.jlntv.cn/sptv_sd/1796784441/1796787844145.ts?_upt=405569771796795044",
+        "segment_url": "http://stream2.jlntv.cn/sptv_sd/1796886677/1796888246676.ts?_upt=d800fc571796895446",
         "reason": "ok"
       }
     ],
@@ -953,10 +894,10 @@
         "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2",
         "playable": true,
         "status": 200,
-        "response_time_ms": 270.66580199999635,
-        "download_speed_kbps": 30723.045901054367,
+        "response_time_ms": 229.67469600001778,
+        "download_speed_kbps": 34538.5389370216,
         "tested_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/chunklist_b2596000_slENG.m3u8?id=2",
-        "segment_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/media-ubf4jm5wp_b2596000_slENG_305025.ts?id=2",
+        "segment_url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/media-ubf4jm5wp_b2596000_slENG_315064.ts?id=2",
         "reason": "ok"
       }
     ],
@@ -968,10 +909,10 @@
         "url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 967.9261580000116,
-        "download_speed_kbps": 5675.451634671816,
+        "response_time_ms": 1418.5350390000053,
+        "download_speed_kbps": 7337.807305324417,
         "tested_url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.ts.m3u8",
-        "segment_url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/2026/12/09/03/44/16-06000.ts",
+        "segment_url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/2026/12/10/07/37/28-06000.ts",
         "reason": "ok"
       }
     ],
@@ -983,10 +924,10 @@
         "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 104.8274030000016,
-        "download_speed_kbps": 5961.492497914149,
+        "response_time_ms": 65.01848099998142,
+        "download_speed_kbps": 32974.089377932796,
         "tested_url": "http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8",
-        "segment_url": "http://38.64.72.148/hls/modn/list/4005/chunk05219.ts",
+        "segment_url": "http://38.64.72.148/hls/modn/list/4005/chunk021951.ts",
         "reason": "ok"
       }
     ],
@@ -998,10 +939,10 @@
         "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1148.4198690000085,
-        "download_speed_kbps": 2061.2248798344763,
+        "response_time_ms": 1082.7480290000153,
+        "download_speed_kbps": 2894.268483739596,
         "tested_url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/chunklist_b1500.m3u8",
-        "segment_url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/media_b1500_20431.ts",
+        "segment_url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/media_b1500_30470.ts",
         "reason": "ok"
       }
     ],
@@ -1013,10 +954,10 @@
         "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
         "playable": true,
         "status": 200,
-        "response_time_ms": 151.58644899997853,
-        "download_speed_kbps": 65203.23731596339,
+        "response_time_ms": 101.29624700005024,
+        "download_speed_kbps": 168211.72227833368,
         "tested_url": "https://10.fast.hidns.vip/163189/viu/video/index.php",
-        "segment_url": "https://10.fast.hidns.vip/163189/viu/video/248766254834930.jpg",
+        "segment_url": "https://10.fast.hidns.vip/163189/viu/video/249770094834930.jpg",
         "reason": "ok"
       }
     ],
@@ -1028,10 +969,10 @@
         "url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 484.7621570000058,
-        "download_speed_kbps": 83945.63771836151,
+        "response_time_ms": 569.8814170000333,
+        "download_speed_kbps": 5170.730918577899,
         "tested_url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist_1080.m3u8",
-        "segment_url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/20260827T095227/playlist_1080/08963/playlist_1080_00036.ts",
+        "segment_url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/20260827T095227/playlist_1080/09063/playlist_1080_00075.ts",
         "reason": "ok"
       }
     ],
@@ -1043,10 +984,10 @@
         "url": "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 182.15355000000955,
-        "download_speed_kbps": 21505.104759983482,
+        "response_time_ms": 84.15955499998518,
+        "download_speed_kbps": 52215.606170174186,
         "tested_url": "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8",
-        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318-134043.ts",
+        "segment_url": "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318-159140.ts",
         "reason": "ok"
       }
     ],
@@ -1058,10 +999,10 @@
         "url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1016.295509999992,
-        "download_speed_kbps": 3531.0700595542094,
+        "response_time_ms": 785.68023400004,
+        "download_speed_kbps": 6529.273348142839,
         "tested_url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
-        "segment_url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/media_w1177047531_20429.ts",
+        "segment_url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/media_w1177047531_30468.ts",
         "reason": "ok"
       }
     ],
@@ -1073,10 +1014,10 @@
         "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 962.3319250000009,
-        "download_speed_kbps": 4192.738330453263,
+        "response_time_ms": 748.9222899999959,
+        "download_speed_kbps": 6134.214847745582,
         "tested_url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
-        "segment_url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/2026-12-09/11/44-47_56945.ts",
+        "segment_url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/2026-12-10/15/37-57_27453.ts",
         "reason": "ok"
       }
     ],
@@ -1088,10 +1029,10 @@
         "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
         "playable": true,
         "status": 200,
-        "response_time_ms": 619.4422789999976,
-        "download_speed_kbps": 3911.9173876429177,
+        "response_time_ms": 460.47156599996697,
+        "download_speed_kbps": 5120.439251625751,
         "tested_url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "segment_url": "http://120.70.60.179:9901/tsfile/live/live_1002_1_287222.ts?key=txiptv&key2=287222",
+        "segment_url": "http://120.70.60.179:9901/tsfile/live/live_1002_1_307294.ts?key=txiptv&key2=307294",
         "reason": "ok"
       }
     ],
@@ -1103,10 +1044,10 @@
         "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
         "playable": true,
         "status": 200,
-        "response_time_ms": 656.0825610000052,
-        "download_speed_kbps": 3592.7871189839,
+        "response_time_ms": 502.419395000004,
+        "download_speed_kbps": 4801.364050763764,
         "tested_url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
-        "segment_url": "http://120.70.60.179:9901/tsfile/live/live_1002_1_287222.ts?key=txiptv&key2=287222",
+        "segment_url": "http://120.70.60.179:9901/tsfile/live/live_1002_1_307294.ts?key=txiptv&key2=307294",
         "reason": "ok"
       }
     ],
@@ -1118,10 +1059,10 @@
         "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1345.3452109999944,
-        "download_speed_kbps": 4165.529044287096,
+        "response_time_ms": 1146.4323110000123,
+        "download_speed_kbps": 4031.8824286090758,
         "tested_url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
-        "segment_url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh/1796787887896.ts?domain=pili-live-hls-zdzz-tv.zzxwcm.cn",
+        "segment_url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh/1796888277600.ts?domain=pili-live-hls-zdzz-tv.zzxwcm.cn",
         "reason": "ok"
       }
     ],
@@ -1133,10 +1074,10 @@
         "url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 3473.9705759999993,
-        "download_speed_kbps": 5139.870863074901,
+        "response_time_ms": 2055.609648999962,
+        "download_speed_kbps": 8106.365177564073,
         "tested_url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
-        "segment_url": "https://live.vtibet.cn/live/ZYWS20261016.stream-598929303.ts?ctyun_app=live&ctyun_stream=ZYWS20261016.stream&ctyun_rate=2564.000",
+        "segment_url": "https://live.vtibet.cn/live/ZYWS20261016.stream-598962765.ts?ctyun_app=live&ctyun_stream=ZYWS20261016.stream&ctyun_rate=2564.000",
         "reason": "ok"
       }
     ],
@@ -1148,10 +1089,40 @@
         "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 3764.5652120000077,
-        "download_speed_kbps": 882.9470069637572,
+        "response_time_ms": 1804.2258210000455,
+        "download_speed_kbps": 17614.52760758399,
         "tested_url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
-        "segment_url": "https://srs.iybtv.cn/video/YBTV11/20261209/ts/1144/1796787840829@10000.ts",
+        "segment_url": "https://srs.iybtv.cn/video/YBTV11/20261210/ts/1537/1796888233817@10000.ts",
+        "reason": "ok"
+      }
+    ],
+    "YichangSanxiaGeneralChannel": [
+      {
+        "channel_name": "Yichang Sanxia General Channel",
+        "normalized_name": "YichangSanxiaGeneralChannel",
+        "group_title": "其他",
+        "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+        "playable": true,
+        "status": 200,
+        "response_time_ms": 1084.2741250000358,
+        "download_speed_kbps": 8455.333692903727,
+        "tested_url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+        "segment_url": "https://liveplay.ycrmt.cn/sxgd/liveplay.ycrmt.cn_zhpd-1796888252156.ts",
+        "reason": "ok"
+      }
+    ],
+    "YichangSanxiaTravel&LifeChannel": [
+      {
+        "channel_name": "Yichang Sanxia Travel & Life Channel",
+        "normalized_name": "YichangSanxiaTravel&LifeChannel",
+        "group_title": "其他",
+        "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+        "playable": true,
+        "status": 200,
+        "response_time_ms": 1499.1755559999547,
+        "download_speed_kbps": 8605.406423005548,
+        "tested_url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+        "segment_url": "https://liveplay.ycrmt.cn/sxgd/liveplay.ycrmt.cn_lysh-1796888259493.ts",
         "reason": "ok"
       }
     ],
@@ -1163,8 +1134,8 @@
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
         "playable": true,
         "status": 200,
-        "response_time_ms": 1403.9399650000064,
-        "download_speed_kbps": 6446.491695828819,
+        "response_time_ms": 1018.5481589999767,
+        "download_speed_kbps": 6983.57871264004,
         "tested_url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
         "segment_url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p/0/00008ab1eaa9fc63_389124_fea50.ts",
         "reason": "ok"
